@@ -22,4 +22,46 @@ The objective of this project is to analyse Blinkit sales data using Microsoft P
 
 3. Dashboard
 
-Link : 
+Link : <a href="https://github.com/Reshma083/BlinkIt-Sales-Analysis-Dashboard/blob/main/BLINKR.pbix">Dashboard
+
+4. Key Insights
+   
+•	Total Sales: Generated approximately $1.20M in total sales.
+
+•	Fat Content: Low Fat products contribute more sales ($776.32K) than Regular products ($425.36K).
+
+•	Item Type: Fruits & Vegetables and Snack Foods are the highest-selling categories.
+
+•	Outlet Size: Tier 3 outlets generate the highest sales ($472.13K).
+
+•	Outlet Location: Tier 3 locations perform better than Tier 1 and Tier 2.
+
+•	Outlet Establishment: Outlets established in 2018 show the highest sales contribution ($0.20M).
+
+•	Outlet Type: Supermarket Type 1 contributes the highest sales.
+
+Screenshot :
+
+
+
+5. Business Reporting
+
+The analysis provides the following recommendations to improve Blinkit sales:
+
+•	Analysed total sales, average sales, number of items, and average customer ratings.
+
+•	Compared sales performance across product categories, fat content, outlet sizes, and outlet locations.
+
+•	Identified top-performing outlet types and yearly sales trends using interactive visualizations.
+
+•	Maintain sufficient stock of high-selling products and reduce excess stock of low-performing items.
+
+•	Introduce targeted discounts and promotional offers for low-performing product categories.
+
+•	Enhance Outlet Performance by applying successful sales strategies from high-performing outlets to improve sales across other locations.
+
+7. Project Outcome
+
+Developed an interactive Power BI dashboard to analyse Blinkit sales performance, product categories, and outlet operations. The project transforms raw sales data into meaningful insights, helping identify high-performing products and outlets, improve inventory planning, and support better business decisions.
+
+
