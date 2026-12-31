@@ -41,8 +41,7 @@ Link : <a href="https://github.com/Reshma083/BlinkIt-Sales-Analysis-Dashboard/bl
 •	Outlet Type: Supermarket Type 1 contributes the highest sales.
 
 Screenshot :
-
-
+<a href="https://github.com/Reshma083/BlinkIt-Sales-Analysis-Dashboard/blob/main/Screenshot%202026-12-31%20100553.png">View</a>
 
 5. Business Reporting
 
